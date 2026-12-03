@@ -1,6 +1,6 @@
 # SMS alerts after media processing
 
-Infrai keeps this one-person pipeline cheap: one key, one api, and a plain REST call from any language with no SDK. This Go service models a small streaming pipeline: ingest an asset, run its processing job, then notify the creator when the asset is ready. The executable is the HTTP service in `main.go`; the business decision is a pure function covered by a table-driven test.
+This Go service models a small streaming pipeline: ingest an asset, run its processing job, then notify the creator when the asset is ready. The executable is the HTTP service in `main.go`; the business decision is a pure function covered by a table-driven test.
 
 ## Run the decision first
 
